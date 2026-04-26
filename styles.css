@@ -1,0 +1,159 @@
+/* ITE 293 – Human Computer Interaction
+AJ Cabanos Portfolio - Clean Executive Style
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;800;900&display=swap');
+
+:root {
+    --accenture-purple: #a100ff;
+    --dark-gray: #1a1a1a;
+    --light-bg: #f5f6f8;
+}
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Hanken Grotesk', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--dark-gray);
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+nav h2 {
+    font-weight: 800;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--dark-gray);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Hover + Active State */
+nav ul li a:hover,
+nav ul li a.active {
+    color: var(--accenture-purple);
+}
+
+/* MAIN CONTENT BOX */
+.home {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+/* PROFILE IMAGE */
+.home img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid var(--accenture-purple);
+}
+
+/* HEADINGS */
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+h3 {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* PARAGRAPHS */
+p {
+    margin-top: 10px;
+    line-height: 1.8;
+}
+
+/* LISTS */
+ul {
+    margin-top: 10px;
+    text-align: left;
+    display: inline-block;
+}
+
+/* LINKS */
+a {
+    color: var(--accenture-purple);
+}
+
+/* CTA BUTTON */
+.cta-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: var(--accenture-purple);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    opacity: 0.85;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* SELECTION COLOR */
+::selection {
+    background-color: #f3e8ff;
+    color: #581c87;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .home {
+        margin: 20px;
+        padding: 20px;
+    }
+}
